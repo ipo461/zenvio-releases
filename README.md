@@ -45,7 +45,7 @@ every clipper costs a few FPS because copying and encoding the screen isn't free
 
 - works with **NVIDIA, AMD and Intel** graphics cards (it uses the card's built-in video encoder). I've only been able to test on NVIDIA so far, so if something's off on AMD or Intel please send a problem report
 - games in borderless or windowed mode work best. exclusive fullscreen might not
-- your clips stay on your pc. Reywvo doesn't upload anything. it only goes online to check this page for updates (and download them), for a tiny anonymous once-a-day head count you can switch off, and when you send a problem report yourself
+- your clips stay on your pc. Reywvo doesn't upload anything. it only goes online to check this page for updates (and download them), for a tiny anonymous once-a-day head count (with the number of clips you saved, just the number) that you can switch off, when you send a problem report yourself, and for the supporter list when you open the Support page
 
 ## something broke?
 
@@ -55,7 +55,7 @@ no internet, or the app won't open at all? open an [issue](https://github.com/ip
 
 ## terms & privacy
 
-by using Reywvo you agree to the [terms of use](https://reywvo.com/terms/). the [privacy policy](https://reywvo.com/privacy/) explains the little bit of data Reywvo ever handles (update checks, the anonymous head count, and problem reports you send yourself). questions or deleting a report: iposbots@proton.me
+by using Reywvo you agree to the [terms of use](https://reywvo.com/terms/). the [privacy policy](https://reywvo.com/privacy/) explains the little bit of data Reywvo ever handles (update checks, the anonymous head count with your clip number, problem reports you send yourself, and the supporter list on the Support page). questions or deleting a report: iposbots@proton.me
 
 ## credits
 
